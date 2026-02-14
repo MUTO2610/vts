@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Love</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="side-banner left">
+        <div class="msg">You're my favorite notification 💕</div>
+        <div class="msg">Your smile > sunshine ☀️</div>
+        <div class="msg">You make my heart skip 💓</div>
+    </div>
+
+    <canvas id="gameCanvas"></canvas>
+    <div id="score">0</div>
+
+    <div class="side-banner right">
+        <div class="msg">Thinking of you always 🥰</div>
+        <div class="msg">You = my happy place 🏠</div>
+        <div class="msg">Perfect just like you ✨</div>
+    </div>
+
+    <div id="gameOver" class="hidden">
+        <h1>How much u love your partner</h1>
+        <div class="scoreboard">
+            <div>You: <span id="playerScore">0</span></div>
+            <div>Me: <span>∞</span></div>
+        </div>
+        <br><button onclick="restartGame()">Play Again</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
